@@ -1,4 +1,3 @@
 # Quantization of eigen modes of spherical particles
 
-
-[[file]]
+to be done
